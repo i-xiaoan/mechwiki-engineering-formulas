@@ -1,6 +1,6 @@
 # MechWiki Engineering Formulas
 
-Short, transparent formula sheets for the sizing checks that come up most often in machine design. Each sheet gives the formula, the variables and units, one worked example, and the assumptions the number depends on. Every sheet ends with a link to the free online calculator that applies the same formula and prints the intermediate values, so a result can be checked by hand.
+Short, transparent formula sheets for the sizing checks that come up most often in machine design. Each sheet gives the formula, the variables and units, one worked example, and the assumptions the number depends on. Each sheet links to related free online calculators. Compare the calculator's inputs and assumptions with the worked example when checking a result.
 
 This is a screening reference, not a design standard. Confirm load ratings, safety factors, tolerances and mounting rules against the selected manufacturer's catalogue and the applicable standard before release.
 
@@ -18,7 +18,7 @@ This is a screening reference, not a design standard. Confirm load ratings, safe
 
 The calculator library is free, with no login, paywall or email gate: **https://mechwiki.com/en/calc**
 
-Nine calculators are currently available with reviewed English copy:
+Nine calculators with reviewed English copy are linked below.
 
 1. [Pneumatic Cylinder Force and Bore Calculator](https://mechwiki.com/en/calc/cylinder-bore)
 2. [Compressed Air Consumption Calculator](https://mechwiki.com/en/calc/cylinder-air-consumption)
@@ -30,7 +30,7 @@ Nine calculators are currently available with reviewed English copy:
 8. [Universal Joint Speed Variation Calculator](https://mechwiki.com/en/calc/universal-joint)
 9. [Mechanical Brake Torque and Stopping Calculator](https://mechwiki.com/en/calc/brake-selection)
 
-The same site also carries illustrated pages for standard components, for example the [deep groove ball bearing](https://mechwiki.com/en/components/parts/deep-groove-ball-bearing) entry. Pages that exist only in Chinese are linked from the sheets and marked `[Chinese]`.
+The same site also carries illustrated pages for standard components, for example the [deep groove ball bearing](https://mechwiki.com/en/components/parts/deep-groove-ball-bearing) entry.
 
 ## Conventions used in these sheets
 
